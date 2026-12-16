@@ -1,0 +1,98 @@
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .top-nav {
+    display: none;
+  }
+
+  .hero,
+  .story-layout,
+  .module-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    gap: 45px;
+  }
+
+  .project-card {
+    min-height: 400px;
+  }
+
+  .story-layout,
+  .module-layout {
+    padding: 60px 0;
+  }
+
+  .story-visual {
+    min-height: 350px;
+  }
+
+  .answer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 0 20px;
+  }
+
+  .brand-muted {
+    display: none;
+  }
+
+  .home-main {
+    padding: 50px 20px 25px;
+  }
+
+  .home-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .project-card {
+    min-height: 360px;
+    padding: 22px;
+  }
+
+  .project-card-bottom {
+    left: 22px;
+    right: 22px;
+    bottom: 22px;
+  }
+
+  .game-topbar {
+    padding: 0 18px;
+    font-size: 0.58rem;
+  }
+
+  .story-layout,
+  .module-layout {
+    width: 90vw;
+  }
+
+  .dialogue-box,
+  .module-dialogue,
+  .glass-card,
+  .feedback-panel,
+  .restore-core {
+    padding: 30px 22px;
+  }
+
+  .quiz-event {
+    padding: 20px;
+  }
+
+  .hud-corner {
+    width: 40px;
+    height: 40px;
+  }
+
+  .skip-button {
+    top: 18px;
+    right: 18px;
+  }
+}

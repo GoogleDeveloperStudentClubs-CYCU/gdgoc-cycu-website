@@ -1,0 +1,28 @@
+@import "./tokens.css";
+@import "./base.css";
+@import "./game/home.css";
+@import "./game/scene.css";
+@import "./game/hud.css";
+@import "./game/opening.css";
+@import "./game/terminal.css";
+@import "./game/story.css";
+@import "./game/module.css";
+@import "./game/buttons.css";
+@import "./game/quiz.css";
+@import "./game/feedback.css";
+@import "./game/restored.css";
+@import "./game/animations.css";
+@import "./game/responsive.css";
+@import "./effects.css";
+@import "./club-logo.css";
+@import "./site.css";
+@import "./app.css";
+@import "./experience.css";
+@import "./boot-completion.css";
+@import "./reduced-motion.css";
+
+.hero h1,
+.hero p,
+.module-dialogue p {
+  white-space: pre-line;
+}
